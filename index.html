@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portofolio UI/UX bertema laut milik seorang siswa PPLG." />
+    <title>Portofolio Laut | PPLG</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header-utama">
+      <nav class="navigasi" aria-label="Navigasi utama" data-i18n-aria="navLabel">
+        <a class="logo" href="#beranda" aria-label="Beranda Portofolio Laut" data-i18n-aria="logoLabel">🌊 <span>Portofolio<span class="logo-aksen">Laut</span></span></a>
+        <button class="tombol-menu" type="button" aria-label="Buka menu navigasi" aria-expanded="false" data-i18n-aria="menuLabel">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="menu-navigasi">
+          <a href="#tentang" data-i18n="navAbout">Tentang</a>
+          <a href="#proyek" data-i18n="navProjects">Proyek</a>
+          <a href="#sertifikat" data-i18n="navCertificates">Sertifikat</a>
+          <a href="#kontak" data-i18n="navContact">Kontak</a>
+          <div class="pilihan-bahasa" role="group" aria-label="Pilih bahasa" data-i18n-aria="languageLabel">
+            <button class="tombol-bahasa aktif" type="button" data-language="id" aria-pressed="true">Indonesia</button>
+            <button class="tombol-bahasa" type="button" data-language="en" aria-pressed="false">English</button>
+          </div>
+          <button class="tombol-tema" type="button" aria-label="Ganti tema warna" data-i18n-aria="themeLabel">☀️</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero" aria-labelledby="judul-hero">
+        <div class="gelembung gelembung-satu"></div>
+        <div class="gelembung gelembung-dua"></div>
+        <div class="isi-hero">
+          <p class="label-kecil" data-i18n="heroEyebrow">HALO, SELAMAT DATANG DI DUNIA SAYA</p>
+          <h1 id="judul-hero"><span data-i18n="heroTitleOne">Menjelajah ide,</span><br /><span data-i18n="heroTitleTwo">menciptakan makna.</span></h1>
+          <p class="deskripsi-hero" data-i18n="heroDescription">Saya <strong>Gladisa Arumi Rosyidah</strong>, siswa PPLG yang senang merancang pengalaman digital sederhana, bersih, dan sedalam lautan.</p>
+          <div class="aksi-hero">
+            <a class="tombol utama" href="#proyek"><span data-i18n="heroProjects">Lihat proyek</span> <span>↗</span></a>
+            <a class="tombol sekunder" href="#tentang" data-i18n="heroAbout">Tentang saya</a>
+          </div>
+        </div>
+        <div class="ilustrasi-laut" aria-label="Ilustrasi penyelam di bawah laut" role="img" data-i18n-aria="oceanIllustration">
+          <div class="matahari"></div>
+          <div class="ikan ikan-satu">🐟</div>
+          <div class="ikan ikan-dua">🐠</div>
+          <div class="karang">🌿</div>
+          <div class="penyelam">🤿</div>
+          <div class="pasir"></div>
+        </div>
+        <div class="gelombang-bawah"></div>
+      </section>
+
+      <section id="tentang" class="bagian tentang" aria-labelledby="judul-tentang">
+        <div class="foto-profil" role="img" aria-label="Foto profil Gladisa Arumi Rosyidah" data-i18n-aria="profilePhoto">
+          <iframe src="https://imgur.com/a/Y36KOkD/embed?pub=true" title="Album foto profil Gladisa Arumi Rosyidah" loading="lazy"></iframe>
+          <div class="bingkai-foto"></div>
+        </div>
+        <div class="isi-tentang">
+          <p class="label-kecil" data-i18n="aboutEyebrow">TENTANG SAYA</p>
+          <h2 id="judul-tentang"><span data-i18n="aboutTitleOne">Sedikit tentang</span><br /><em data-i18n="aboutTitleTwo">saya.</em></h2>
+          <p data-i18n="aboutParagraphOne">Saya adalah pelajar kelas X RPL 3 di SMK Krian 1 Sidoarjo. Bagi saya, desain web adalah lautan ide yang terlihat tenang, tetapi penuh eksplorasi.</p>
+          <p data-i18n="aboutParagraphTwo">Saya menyelami baris-baris HTML, CSS, dan JavaScript untuk menciptakan karya digital yang nyaman dilihat dan bermakna.</p>
+          <p data-i18n="aboutParagraphThree">Saat ini saya sedang mempelajari HTML, CSS, dan JavaScript untuk mengubah ide menjadi karya digital yang bermanfaat.</p>
+          <div class="keahlian"><span>HTML</span><span>CSS</span><span>UI/UX</span><span>JavaScript</span></div>
+        </div>
+      </section>
+
+      <section id="proyek" class="bagian proyek" aria-labelledby="judul-proyek">
+        <div class="judul-bagian">
+          <div>
+            <p class="label-kecil" data-i18n="projectsEyebrow">KARYA PILIHAN</p>
+            <h2 id="judul-proyek"><span data-i18n="projectsTitleOne">Menemukan keindahan</span><br /><em data-i18n="projectsTitleTwo">dalam setiap proyek.</em></h2>
+          </div>
+          <p class="nomor-bagian">01 — 03</p>
+        </div>
+        <div class="kartu-proyek">
+          <article class="kartu">
+            <div class="gambar-kartu warna-koral">🐚<span class="label-gambar">01</span></div>
+            <div class="isi-kartu"><h3 data-i18n="projectOneTitle">Desain Bara Api</h3><p data-i18n="projectOneDescription">Saya membuat desain bertema bara api menggunakan aplikasi Illustrator.</p><a href="#kontak"><span data-i18n="projectDetails">Lihat detail</span> <span>↗</span></a></div>
+          </article>
+          <article class="kartu">
+            <div class="gambar-kartu warna-laut">🪼<span class="label-gambar">02</span></div>
+            <div class="isi-kartu"><h3 data-i18n="projectTwoTitle">Kalkulator Sederhana</h3><p data-i18n="projectTwoDescription">Saya membuat kalkulator sederhana menggunakan Flowgorithm.</p><a href="#kontak"><span data-i18n="projectDetails">Lihat detail</span> <span>↗</span></a></div>
+          </article>
+          <article class="kartu">
+            <div class="gambar-kartu warna-pasir">🐳<span class="label-gambar">03</span></div>
+            <div class="isi-kartu"><h3 data-i18n="projectThreeTitle">Presentasi Canva</h3><p data-i18n="projectThreeDescription">Saya membuat presentasi menggunakan Canva.</p><a href="#kontak"><span data-i18n="projectDetails">Lihat detail</span> <span>↗</span></a></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sertifikat" class="bagian sertifikat" aria-labelledby="judul-sertifikat">
+        <div class="judul-bagian">
+          <div>
+            <p class="label-kecil" data-i18n="certificatesEyebrow">PENCAPAIAN</p>
+            <h2 id="judul-sertifikat" data-i18n="certificatesTitle">Sertifikat</h2>
+          </div>
+        </div>
+        <article class="kartu kartu-sertifikat">
+          <div class="gambar-sertifikat">
+            <iframe src="https://imgur.com/a/6sGlW4O/embed?pub=true" title="Sertifikat HTML" loading="lazy"></iframe>
+          </div>
+          <div class="isi-kartu">
+            <h3>HTML</h3>
+            <p data-i18n="certificateDescription">Sertifikat HTML</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer id="kontak" class="footer">
+      <div><p class="label-kecil" data-i18n="contactEyebrow">MARI TERHUBUNG</p><h2><span data-i18n="contactTitleOne">Punya ide menarik?</span><br /><em data-i18n="contactTitleTwo">Mari ngobrol.</em></h2></div>
+      <div class="kontak-kanan"><a href="mailto:gladisa.arumi.rosyidah@email.com">gladisa.arumi.rosyidah@email.com ↗</a><p data-i18n="location">Sidoarjo, Jawa Timur</p><div class="sosial"><a href="#kontak">Instagram</a><a href="#kontak">LinkedIn</a><a href="#kontak">GitHub</a></div></div>
+      <p class="hak-cipta" data-i18n="copyright">© 2026 Gladisa Arumi Rosyidah · Dibuat dengan rasa ingin tahu.</p>
+    </footer>
+    <button class="tombol-atas" type="button" aria-label="Kembali ke atas" data-i18n-aria="backToTop">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>
